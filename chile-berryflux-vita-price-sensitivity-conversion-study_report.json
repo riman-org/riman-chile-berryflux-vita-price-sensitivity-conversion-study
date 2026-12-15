@@ -866,5 +866,9 @@
       ],
       "conclusion": "Cette étude confirme que, bien que l'actif Berryflux Vita démontre une forte compatibilité physiologique avec les besoins de la peau chilienne, notamment en ce qui concerne l'hydratation sans graisse, le succès commercial est entravé par des inadéquations de formulation dans des microclimats spécifiques et un déficit profond de confiance clinique locale. Le NPS négatif (-13,5) sert d'avertissement critique contre l'extension des tactiques de marketing actuelles. Le levier principal de croissance réside dans le comblement du « fossé de preuves » : les consommateurs sont disposés à payer pour des concentrations exclusives mais nécessitent des données localisées pour surmonter l'anxiété concernant les résultats d'élasticité. Les impératifs stratégiques incluent l'adaptation de la texture de l'Huile Nettoyante Purcell pour l'air sec de Santiago, le lancement d'études cliniques spécifiques au Chili pour valider les allégations brevetées et l'utilisation des réseaux de cliniques esthétiques B2B pour stimuler les conversions endossées par les pairs. Sans ces interventions, la haute sensibilité au prix du segment à revenus moyens continuera de supprimer les taux d'adoption du rituel complet."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
